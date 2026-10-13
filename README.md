@@ -2,6 +2,10 @@
 
 `obsidian-vault-setup` 是一个面向 Codex 的本地 Skill，用来建立或补齐 Obsidian Vault 的目录骨架、核心插件配置、笔记模板与 Bases 数据库视图。
 
+<!-- project-support:start -->
+> 如果本项目对你或你的 AI 开发有帮助，下载使用或借鉴后，欢迎点个 [Star](https://github.com/EagleRanger/obsidian-vault-setup) 支持，也让更多有同类需求的人找到它。
+<!-- project-support:end -->
+
 当前版本：`v1.0.0`
 
 ## 特点
