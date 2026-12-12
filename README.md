@@ -6,7 +6,13 @@
 > 如果本项目对你或你的 AI 开发有帮助，下载使用或借鉴后，欢迎点个 [Star](https://github.com/EagleRanger/obsidian-vault-setup) 支持，也让更多有同类需求的人找到它。
 <!-- project-support:end -->
 
-当前版本：`v1.0.0`
+## v1.0.1 更新
+
+打包时保留 UTF-8 中文路径。已有笔记和自定义模板目录保持原样，核心插件列表变更前自动备份。若验收结果为 `custom_preserved_review_mapping`，请在 Obsidian 里确认现有模板目录与新模板的对应关系。
+
+从[正式发布页](https://github.com/EagleRanger/obsidian-vault-setup/releases/latest) 选择自定义 ZIP。对照该版本 SHA-256，解压到新目录，进入含有 `distribution.json` 的目录，用 `python -B verify_distribution.py` 验证文件。
+
+升级前将旧版备份到 Skill 搜索路径外，核对后再移出原目录。先在独立目录验证新版。需要回滚时，保留新目录并移到其他位置，确认原路径空闲后放回旧备份。 操作现有知识库前请另外备份笔记和配置。回退 Skill 不会自动还原知识库。
 
 ## 特点
 
@@ -33,7 +39,7 @@
 然后粘贴 Obsidian Vault 的完整路径。也可直接运行：
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup-obsidian-vault.ps1 -VaultPath "D:\你的知识库"
+powershell -NoProfile -File scripts/setup-obsidian-vault.ps1 -VaultPath "D:\你的知识库"
 ```
 
 ## macOS

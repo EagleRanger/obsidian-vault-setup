@@ -3,6 +3,9 @@ name: obsidian-vault-setup
 description: 在 Windows 或 macOS 的本地文件夹中自动建立或补齐 Obsidian 知识库骨架、核心插件配置、模板与 Bases 数据库视图，并进行非破坏性验收。用于“配置黑曜石数据库”“Obsidian Bases”“建立本地知识库”“迁移 Vault”“一键初始化 Obsidian”或降低新手配置成本。默认不配置 Copilot、API、云数据库或任何密钥，不覆盖已有笔记。
 ---
 
+Windows 脚本保留原有自定义模板路径并返回 custom_preserved_review_mapping。此状态须手工核验活动模板位置，不能宣称已改为默认路径。核心插件清单变化前自动备份。
+
+
 # Obsidian 本地知识库自动配置
 
 ## 原则
